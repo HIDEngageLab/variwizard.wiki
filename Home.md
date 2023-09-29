@@ -11,6 +11,8 @@ The following scenarios illustrate the usage of the wizard with a Varikey module
 
 In these examples, it is assumed that you are in the folder containing the precompiled program and can enter commands in the terminal.
 
+:exclamation: Attention: Please consider the access permissions for the USB device; if necessary, use examples with `sudo`.
+
 ## All Options
 
 The following command lists all available options.
