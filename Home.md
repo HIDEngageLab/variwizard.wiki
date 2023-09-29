@@ -75,8 +75,7 @@ You can retrieve the processor temperature on the VariKey module using the follo
 ./wizard -d /dev/hidraw -u 1234567890 -t
 ```
 
-
-# Backlight
+## Backlight
 
 The following command can be used to set the backlight mode:
 
@@ -98,7 +97,9 @@ The integer value for the `-x` option (horizontal offset from the left display e
 
 The integer value for the `-y` option (vertical offset from the top display edge) can be specified in lines; one screen line is 8 pixels tall.
 
-After the output, the cursor position will not be changed.
+Attention: After the text output, the cursor position will be changed.
+
+Attention: After the icon output, the cursor position will not be changed.
 
 ## Setting Font (Size)
 
