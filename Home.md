@@ -53,7 +53,7 @@ Both short and long forms of the options can be used.
 ./wizard -l /dev/hidraw
 ```
 
-Please note that `/dev/hidraw` is a pattern; when executed, it searches for devices from `/dev/hidraw0` to `/dev/hidraw15`.
+Please note that `/dev/hidraw` is a pattern; when executed, program searches for devices from `/dev/hidraw0` to `/dev/hidraw15`.
 
 If devices are found, the unique identifier of one of the devices can be used in further scenarios.
 
@@ -62,7 +62,7 @@ If devices are found, the unique identifier of one of the devices can be used in
 The following command can be used to restart a VariKey module:
 
 ```bash
-./wizard -u 1234567890 -r
+./wizard -d /dev/hidraw -u 1234567890 -r
 ```
 
 ## Processor Temperature
@@ -70,15 +70,16 @@ The following command can be used to restart a VariKey module:
 You can retrieve the processor temperature on the VariKey module using the following command:
 
 ```bash
-./wizard -u 1234567890 -t
+./wizard -d /dev/hidraw -u 1234567890 -t
 ```
+
 
 # Backlight
 
 The following command can be used to set the backlight mode:
 
 ```bash
-./wizard -u 1234567890 -b 0
+./wizard -d /dev/hidraw  -u 1234567890 -b 0
 ```
 
 Where the integer value for the `-b` option can be found in the VariKey documentation.
@@ -88,7 +89,7 @@ Where the integer value for the `-b` option can be found in the VariKey document
 The following command can be used to determine the position of a virtual cursor on the OLED display:
 
 ```bash
-./wizard -u 1234567890 -x 0 -y 0
+./wizard -d /dev/hidraw -u 1234567890 -x 0 -y 0
 ```
 
 The integer value for the `-x` option (horizontal offset from the left display edge) can be specified in pixels.
@@ -102,7 +103,7 @@ After the output, the cursor position will not be changed.
 The following command can be used to select one of the predefined fonts:
 
 ```bash
-./wizard -u 1234567890 -f 0
+./wizard -d /dev/hidraw -u 1234567890 -f 0
 ```
 
 Choosing a font also determines the size of the symbols.
@@ -119,7 +120,7 @@ All subsequent outputs will be in the set font.
 The following command can be used to display a text message on the screen:
 
 ```bash
-./wizard -u 1234567890 -m "hello world"
+./wizard -d /dev/hidraw -u 1234567890 -m "hello world"
 ```
 
 The output covers all underlying areas.
@@ -127,7 +128,7 @@ The output covers all underlying areas.
 Text output can be combined with cursor positioning and font selection, like so:
 
 ```bash
-./wizard -u 1234567890 -x 0 -y 0 -f 0 -m "hello world"
+./wizard -d /dev/hidraw -u 1234567890 -x 0 -y 0 -f 0 -m "hello world"
 ```
 Any fragments that extend beyond the screen's boundaries will be clipped at the edge of the display.
 
@@ -136,7 +137,7 @@ Any fragments that extend beyond the screen's boundaries will be clipped at the 
 The following command can be used to display an image at the current cursor position on the screen:
 
 ```bash
-./wizard -u 1234567890 -i 0
+./wizard -d /dev/hidraw -u 1234567890 -i 0
 ```
 
 The integer value for the `-i` option is an icon index and can be found in the VariKey documentation.
@@ -144,7 +145,7 @@ The integer value for the `-i` option is an icon index and can be found in the V
 Icon output can be combined with cursor positioning:
 
 ```bash
-./wizard -u 1234567890 -x 0 -y 0 -i 0
+./wizard -d /dev/hidraw -u 1234567890 -x 0 -y 0 -i 0
 ```
 
 The output covers all underlying areas.
