@@ -122,11 +122,11 @@ Currently, `wizard` supports the following fonts:
 
 | Parameter Value | Font Size | Commentary |
 |-----------------|-----------|------------|
-| 1               | Small     |            |
-| 2               | Normal    |            |
-| 3               | Big       |            |
-| 4               | Huge      | Not all symbols are defined |
-| 5               | Symbol    | Only a few characters are defined |
+| 1               | Small     | 7 cols, 8 rows |
+| 2               | Normal    | 8 cols, 16 rows |
+| 3               | Big       | 16 cols, 24 rows |
+| 4               | Huge      | 24 cols, 32 rows; Not all symbols are defined (7-digits) |
+| 5               | Symbol    | 16 cols, 16 rows; Only a few characters are defined |
 
 In the [`pixel2code` project](https://github.com/HIDEngageLab/pixel2code), a pixel font editor is provided.
 
