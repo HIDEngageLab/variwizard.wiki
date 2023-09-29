@@ -85,6 +85,19 @@ The following command can be used to set the backlight mode:
 
 Where the integer value for the `-b` option can be found in the VariKey documentation.
 
+Currently, VariKey devices and the `wizard` tool support the following backlight modes:
+
+| Parameter Value | Font Size | Commentary                |
+|-----------------|-----------|---------------------------|
+| 1               | medium    | Medium-speed color change |
+| 2               | slow      | Slow color change         |
+| 3               | turbo     | Fast color change         |
+| 4               | constant  | Current color frozen, no change |
+| 5               | not mounted | Rapidly blinking red, alarm or error |
+| 6               | mounted   | Constant green; normal state |
+| 7               | suspended | Green, slow blinking; warning |
+| 8               | off       | Backlight off             |
+
 ## Setting Output Position
 
 The following command can be used to determine the position of a virtual cursor on the OLED display:
