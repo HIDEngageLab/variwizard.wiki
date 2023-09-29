@@ -38,6 +38,7 @@ gadget controller
   -y, --line=LINE            set the line for the next output (0-3)
   -i, --icon=ICON            draw predefined icon (check the docs)
   -b, --backlight=MODE       set the backlight mode (check the docs)
+  -B, --backcolor=RGB        set the backlight color with hex RRGGBB (check the docs)
   -t, --temperature          show gadget processor temperature
   -?, --help                 Give this help list
       --usage                Give a short usage message
