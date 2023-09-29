@@ -77,7 +77,7 @@ You can retrieve the processor temperature on the VariKey module using the follo
 
 ## Backlight
 
-The following command can be used to set the backlight mode:
+The following command can be used to set one of the predefined backlight modes:
 
 ```bash
 ./wizard -d /dev/hidraw  -u 1234567890 -b 0
@@ -97,6 +97,24 @@ Currently, VariKey devices and the `wizard` tool support the following backlight
 | 6               | mounted   | Constant green; normal state |
 | 7               | suspended | Green, slow blinking; warning |
 | 8               | off       | Backlight off             |
+
+The following command can be used to set one of the predefined backlight modes:
+
+```bash
+./wizard -d /dev/hidraw  -u 1234567890 -b 0
+```
+
+The following command can be used to directly set a color:
+
+```bash
+./wizard -d /dev/hidraw -u 1234567890 -B aabbcc
+```
+
+Where `aa` is a one-byte hexadecimal value for the red channel (0-ff), `bb` is a value for the green channel, and `cc` is a value for the blue channel.
+
+For example, the value `ff0000` would set the backlight to red.
+
+Note: The target color is slowly blended from the current color; there is no abrupt switch.
 
 ## Setting Output Position
 
